@@ -1,0 +1,1399 @@
+{
+    "version": "0.4",
+    "title": "Footer",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-footer",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_canvas"
+    },
+    "content": [
+        {
+            "id": "1f4cc314",
+            "settings": {
+                "background_color": "#F4F4F4",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "20",
+                    "bottom": "20",
+                    "left": "20",
+                    "isLinked": ""
+                },
+                "__globals__": {
+                    "background_color": "",
+                    "background_overlay_color": ""
+                },
+                "background_size": "cover",
+                "background_overlay_background": "classic",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": "1",
+                    "sizes": []
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "flex_gap": {
+                    "size": "0",
+                    "column": "0",
+                    "row": "0",
+                    "unit": "px"
+                },
+                "background_overlay_position": "top left",
+                "background_overlay_repeat": "no-repeat",
+                "background_overlay_image": {
+                    "url": "",
+                    "id": ""
+                },
+                "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "z_index": "0",
+                "background_image": {
+                    "url": "https:\/\/templatekit.jegtheme.com\/hestate\/wp-content\/uploads\/sites\/40\/2021\/02\/white-plaster-texture.jpg",
+                    "id": "1006"
+                },
+                "background_position": "center center",
+                "background_overlay_size_mobile": "contain",
+                "flex_direction": "row",
+                "flex_align_items": "stretch",
+                "content_width": "full"
+            },
+            "elements": [
+                {
+                    "id": "55bb2366",
+                    "settings": {
+                        "background_background": "classic",
+                        "background_image": {
+                            "url": "https:\/\/templatekit.jegtheme.com\/hestate\/wp-content\/uploads\/sites\/40\/2021\/02\/footer-overlay2x-e1613019434568.png",
+                            "id": "505",
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "background_position": "top left",
+                        "background_repeat": "no-repeat",
+                        "background_size": "initial",
+                        "background_bg_width": {
+                            "unit": "%",
+                            "size": "22",
+                            "sizes": []
+                        },
+                        "background_overlay_background": "classic",
+                        "background_overlay_image": {
+                            "url": "https:\/\/templatekit.jegtheme.com\/hestate\/wp-content\/uploads\/sites\/40\/2021\/02\/overlay-shape2@2x.png",
+                            "id": "36",
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "background_overlay_position": "bottom right",
+                        "background_overlay_repeat": "no-repeat",
+                        "background_overlay_size": "initial",
+                        "background_overlay_bg_width": {
+                            "unit": "%",
+                            "size": "25",
+                            "sizes": []
+                        },
+                        "background_overlay_opacity": {
+                            "unit": "px",
+                            "size": "1",
+                            "sizes": []
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "120",
+                            "right": "10",
+                            "bottom": "20",
+                            "left": "10",
+                            "isLinked": ""
+                        },
+                        "__globals__": {
+                            "background_color": "globals\/colors?id=primary"
+                        },
+                        "background_bg_width_tablet": {
+                            "unit": "px",
+                            "size": "238",
+                            "sizes": []
+                        },
+                        "background_overlay_bg_width_tablet": {
+                            "unit": "px",
+                            "size": "325",
+                            "sizes": []
+                        },
+                        "padding_tablet": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": "1"
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "5cff4d97",
+                            "settings": {
+                                "_column_size": "100",
+                                "margin_tablet": {
+                                    "unit": "px",
+                                    "top": "100",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "margin_mobile": {
+                                    "unit": "px",
+                                    "top": "150",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "align": "center",
+                                "content_width": "full",
+                                "flex_align_items": "center",
+                                "flex_direction": "row",
+                                "flex_wrap": "wrap",
+                                "flex_gap_tablet": {
+                                    "column": "0",
+                                    "row": "0",
+                                    "isLinked": "1",
+                                    "unit": "px",
+                                    "size": "0"
+                                },
+                                "padding_tablet": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "20",
+                                    "bottom": "40",
+                                    "left": "20",
+                                    "isLinked": ""
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": "100",
+                                    "sizes": []
+                                },
+                                "padding_mobile": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "20",
+                                    "bottom": "0",
+                                    "left": "20",
+                                    "isLinked": ""
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "bc1ac83",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "width": {
+                                            "unit": "%",
+                                            "size": "60",
+                                            "sizes": []
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": "1"
+                                        },
+                                        "_flex_size": "grow",
+                                        "width_tablet": {
+                                            "unit": "%",
+                                            "size": "100",
+                                            "sizes": []
+                                        },
+                                        "width_mobile": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "18ae1edd",
+                                            "settings": {
+                                                "title": "Subscribe To Our Newsletters",
+                                                "_margin": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "align": "left",
+                                                "__globals__": {
+                                                    "typography_typography": "globals\/typography?id=fa93100",
+                                                    "title_color": "globals\/colors?id=e990a77"
+                                                },
+                                                "_element_width": "initial",
+                                                "_element_custom_width": {
+                                                    "unit": "%",
+                                                    "size": "59",
+                                                    "sizes": []
+                                                },
+                                                "_flex_align_self": "flex-start",
+                                                "align_tablet": "center",
+                                                "_margin_tablet": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "40",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "_element_width_tablet": "initial",
+                                                "_element_custom_width_tablet": {
+                                                    "unit": "px",
+                                                    "size": "470",
+                                                    "sizes": []
+                                                },
+                                                "_flex_align_self_tablet": "center"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "heading",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "583f9ac",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "width": {
+                                            "unit": "%",
+                                            "size": "35",
+                                            "sizes": []
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "40",
+                                            "isLinked": ""
+                                        },
+                                        "_flex_size": "grow",
+                                        "width_tablet": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "width_mobile": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "margin_tablet": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "40",
+                                            "left": "0",
+                                            "isLinked": ""
+                                        },
+                                        "padding_tablet": {
+                                            "unit": "%",
+                                            "top": "0",
+                                            "right": "20",
+                                            "bottom": "0",
+                                            "left": "20",
+                                            "isLinked": ""
+                                        },
+                                        "padding_mobile": {
+                                            "unit": "%",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": "1"
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "826b8ab",
+                                            "settings": {
+                                                "sg_form_email_placeholder": "Your Email",
+                                                "sg_form_email_icon_enable": "",
+                                                "sg_form_button_text": "",
+                                                "sg_form_button_icon": {
+                                                    "value": "jki jki-arrow-right-light",
+                                                    "library": "jkiticon"
+                                                },
+                                                "sg_form_success_message": "Successfully listed this email",
+                                                "st_input_background_background_background": "classic",
+                                                "st_input_border_radius_responsive": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "st_input_padding_responsive": {
+                                                    "unit": "px",
+                                                    "top": "18",
+                                                    "right": "20",
+                                                    "bottom": "18",
+                                                    "left": "20",
+                                                    "isLinked": ""
+                                                },
+                                                "st_input_border_border_border": "none",
+                                                "st_input_margin_right_responsive": {
+                                                    "unit": "px",
+                                                    "size": "10",
+                                                    "sizes": []
+                                                },
+                                                "st_input_margin_bottom_responsive": {
+                                                    "unit": "px",
+                                                    "size": "0",
+                                                    "sizes": []
+                                                },
+                                                "st_button_border_radius_responsive": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "st_button_padding_responsive": {
+                                                    "unit": "px",
+                                                    "top": "17",
+                                                    "right": "0",
+                                                    "bottom": "12",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "st_button_margin_responsive": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "st_button_width_responsive": {
+                                                    "unit": "px",
+                                                    "size": "65",
+                                                    "sizes": []
+                                                },
+                                                "st_button_normal_background_background_background": "classic",
+                                                "st_button_hover_background_background_background": "classic",
+                                                "st_button_icon_spacing_responsive": {
+                                                    "unit": "px",
+                                                    "size": "0",
+                                                    "sizes": []
+                                                },
+                                                "st_button_icon_size_responsive": {
+                                                    "unit": "px",
+                                                    "size": "25",
+                                                    "sizes": []
+                                                },
+                                                "_element_custom_width": {
+                                                    "unit": "%",
+                                                    "size": "0",
+                                                    "sizes": []
+                                                },
+                                                "_flex_size": "grow",
+                                                "__globals__": {
+                                                    "st_input_color_responsive": "globals\/colors?id=primary",
+                                                    "st_button_normal_color_responsive": "globals\/colors?id=e990a77",
+                                                    "st_button_normal_background_background_color": "globals\/colors?id=accent",
+                                                    "st_input_placeholder_typography_content_typography_typography": "globals\/typography?id=4636050",
+                                                    "st_input_typography_content_typography_typography": "globals\/typography?id=text",
+                                                    "st_input_background_background_color": "globals\/colors?id=e990a77",
+                                                    "st_input_placeholder_color_responsive": "globals\/colors?id=text",
+                                                    "st_button_hover_background_background_color": "globals\/colors?id=d9725cf",
+                                                    "st_button_hover_color_responsive": "globals\/colors?id=e990a77"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "jkit_mailchimp",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "8b031db",
+                                    "settings": {
+                                        "text": "Divider",
+                                        "color": "#78787830",
+                                        "__globals__": {
+                                            "color": ""
+                                        },
+                                        "_margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "10",
+                                            "left": "0",
+                                            "isLinked": ""
+                                        },
+                                        "_element_width": "inherit",
+                                        "_margin_tablet": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "40",
+                                            "left": "0",
+                                            "isLinked": ""
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "divider",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "57bb4a3f",
+                                    "settings": {
+                                        "structure": "40",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "20",
+                                            "left": "0",
+                                            "isLinked": ""
+                                        },
+                                        "padding_tablet": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "30",
+                                            "left": "0",
+                                            "isLinked": ""
+                                        },
+                                        "padding_mobile": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": ""
+                                        },
+                                        "flex_gap": {
+                                            "size": "0",
+                                            "column": "0",
+                                            "row": "0",
+                                            "unit": "px"
+                                        },
+                                        "flex_direction": "row",
+                                        "flex_align_items": "stretch",
+                                        "content_width": "full",
+                                        "flex_wrap_tablet": "wrap"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "4cd2025b",
+                                            "settings": {
+                                                "_column_size": "25",
+                                                "width": {
+                                                    "size": "40",
+                                                    "unit": "%"
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "120",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "width_tablet": {
+                                                    "size": "50",
+                                                    "unit": "%"
+                                                },
+                                                "margin_tablet": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "40",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "content_width": "full",
+                                                "padding_tablet": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "40",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "flex_align_items_mobile": "center",
+                                                "padding_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "e090695",
+                                                    "settings": {
+                                                        "image": {
+                                                            "url": "https:\/\/templatekit.jegtheme.com\/hestate\/wp-content\/uploads\/sites\/40\/2024\/04\/logo-hestate-3.png",
+                                                            "id": "3218",
+                                                            "alt": "",
+                                                            "source": "library",
+                                                            "size": ""
+                                                        },
+                                                        "width": {
+                                                            "unit": "%",
+                                                            "size": "60",
+                                                            "sizes": []
+                                                        },
+                                                        "animation_duration": "slow",
+                                                        "_animation_delay": "100",
+                                                        "width_tablet": {
+                                                            "unit": "%",
+                                                            "size": "71",
+                                                            "sizes": []
+                                                        },
+                                                        "width_mobile": {
+                                                            "unit": "%",
+                                                            "size": "56",
+                                                            "sizes": []
+                                                        },
+                                                        "space_mobile": {
+                                                            "unit": "%",
+                                                            "size": "100",
+                                                            "sizes": []
+                                                        },
+                                                        "link_to": "custom",
+                                                        "align": "left",
+                                                        "align_mobile": "center"
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "image",
+                                                    "elType": "widget"
+                                                },
+                                                {
+                                                    "id": "4cd0dba0",
+                                                    "settings": {
+                                                        "editor": "<p>Subscribe sit amet dignissim sem. Duis suscipit, nisi ut fermentum molestie nibh.\u00a0<\/p>",
+                                                        "__globals__": {
+                                                            "text_color": "globals\/colors?id=e990a77",
+                                                            "typography_typography": "globals\/typography?id=4636050"
+                                                        },
+                                                        "_animation_delay": "200",
+                                                        "align": "left",
+                                                        "_margin_tablet": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "-10",
+                                                            "left": "0",
+                                                            "isLinked": ""
+                                                        },
+                                                        "animation_duration": "slow",
+                                                        "_margin": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "-10",
+                                                            "left": "0",
+                                                            "isLinked": ""
+                                                        },
+                                                        "align_mobile": "center"
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "text-editor",
+                                                    "elType": "widget"
+                                                },
+                                                {
+                                                    "id": "7213a42",
+                                                    "settings": {
+                                                        "social_icon_list": [
+                                                            {
+                                                                "social_icon": {
+                                                                    "value": "jki jki-facebook-light",
+                                                                    "library": "jkiticon"
+                                                                },
+                                                                "_id": "fcf8b5b",
+                                                                "item_icon_primary_color": "#181818",
+                                                                "item_icon_secondary_color": "#FFFFFF",
+                                                                "__globals__": {
+                                                                    "item_icon_primary_color": "globals\/colors?id=primary",
+                                                                    "item_icon_secondary_color": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "true",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "social_icon": {
+                                                                    "value": "fab fa-twitter",
+                                                                    "library": "fa-brands"
+                                                                },
+                                                                "_id": "66ff794",
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "true",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "_id": "07ed2af",
+                                                                "social_icon": {
+                                                                    "value": "jki jki-instagram-1-light",
+                                                                    "library": "jkiticon"
+                                                                },
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "true",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "_id": "a33fec9",
+                                                                "social_icon": {
+                                                                    "value": "jki jki-youtube-v-light",
+                                                                    "library": "jkiticon"
+                                                                },
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "true",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                }
+                                                            }
+                                                        ],
+                                                        "shape": "circle",
+                                                        "align": "",
+                                                        "icon_color": "custom",
+                                                        "icon_size": {
+                                                            "unit": "px",
+                                                            "size": "16",
+                                                            "sizes": []
+                                                        },
+                                                        "icon_padding": {
+                                                            "unit": "em",
+                                                            "size": "0",
+                                                            "sizes": []
+                                                        },
+                                                        "icon_spacing": {
+                                                            "unit": "px",
+                                                            "size": "32",
+                                                            "sizes": []
+                                                        },
+                                                        "icon_spacing_mobile": {
+                                                            "unit": "px",
+                                                            "size": "26",
+                                                            "sizes": []
+                                                        },
+                                                        "row_gap": {
+                                                            "unit": "px",
+                                                            "size": "",
+                                                            "sizes": []
+                                                        },
+                                                        "row_gap_tablet": {
+                                                            "unit": "px",
+                                                            "size": "12",
+                                                            "sizes": []
+                                                        },
+                                                        "_padding_tablet": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "40",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": ""
+                                                        },
+                                                        "_padding_mobile": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": "1"
+                                                        },
+                                                        "_flex_align_self": "flex-start",
+                                                        "__globals__": {
+                                                            "icon_primary_color": "",
+                                                            "icon_secondary_color": "globals\/colors?id=accent",
+                                                            "hover_primary_color": "",
+                                                            "hover_secondary_color": "globals\/colors?id=e990a77"
+                                                        },
+                                                        "icon_secondary_color": "#D08E02",
+                                                        "hover_primary_color": "#FFFFFF00",
+                                                        "hover_secondary_color": "#D08E02",
+                                                        "icon_primary_color": "#FFFFFF00",
+                                                        "align_mobile": "center",
+                                                        "icon_size_mobile": {
+                                                            "unit": "px",
+                                                            "size": "20",
+                                                            "sizes": []
+                                                        },
+                                                        "_element_width_mobile": "inherit"
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "social-icons",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": "1",
+                                            "elType": "container"
+                                        },
+                                        {
+                                            "id": "61d932ea",
+                                            "settings": {
+                                                "_column_size": "25",
+                                                "width": {
+                                                    "size": "18",
+                                                    "unit": "%"
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "width_tablet": {
+                                                    "size": "50",
+                                                    "unit": "%"
+                                                },
+                                                "margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "content_width": "full",
+                                                "width_mobile": {
+                                                    "unit": "%",
+                                                    "size": "50",
+                                                    "sizes": []
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "28adf7d1",
+                                                    "settings": {
+                                                        "title": "Other Pages",
+                                                        "__globals__": {
+                                                            "title_color": "globals\/colors?id=e990a77",
+                                                            "typography_typography": "globals\/typography?id=8b41252"
+                                                        },
+                                                        "header_size": "h6",
+                                                        "_animation_delay": "100"
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "heading",
+                                                    "elType": "widget"
+                                                },
+                                                {
+                                                    "id": "31bc7661",
+                                                    "settings": {
+                                                        "icon_list": [
+                                                            {
+                                                                "text": "About",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "_id": "743fb65",
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "Services",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                },
+                                                                "_id": "2e04810"
+                                                            },
+                                                            {
+                                                                "text": "Pricing",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                },
+                                                                "_id": "ea34e2a"
+                                                            },
+                                                            {
+                                                                "text": "Contact",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                },
+                                                                "_id": "64048f4"
+                                                            }
+                                                        ],
+                                                        "space_between": {
+                                                            "unit": "px",
+                                                            "size": "5",
+                                                            "sizes": []
+                                                        },
+                                                        "__globals__": {
+                                                            "icon_color": "",
+                                                            "text_color": "globals\/colors?id=e990a77",
+                                                            "text_color_hover": "globals\/colors?id=b8d5379",
+                                                            "icon_typography_typography": "globals\/typography?id=text"
+                                                        },
+                                                        "_animation_delay": "100",
+                                                        "icon_size_tablet": {
+                                                            "unit": "px",
+                                                            "size": "14",
+                                                            "sizes": []
+                                                        },
+                                                        "icon_size_mobile": {
+                                                            "unit": "px",
+                                                            "size": "13",
+                                                            "sizes": []
+                                                        },
+                                                        "icon_size": {
+                                                            "unit": "px",
+                                                            "size": "15",
+                                                            "sizes": []
+                                                        },
+                                                        "text_color_hover": "#D08E02",
+                                                        "text_color": "#FFFFFF"
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "icon-list",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": "1",
+                                            "elType": "container"
+                                        },
+                                        {
+                                            "id": "35126ec5",
+                                            "settings": {
+                                                "_column_size": "25",
+                                                "width": {
+                                                    "size": "18",
+                                                    "unit": "%"
+                                                },
+                                                "width_tablet": {
+                                                    "size": "50",
+                                                    "unit": "%"
+                                                },
+                                                "margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "content_width": "full",
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "margin_tablet": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "20",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "width_mobile": {
+                                                    "unit": "%",
+                                                    "size": "50",
+                                                    "sizes": []
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "58b00079",
+                                                    "settings": {
+                                                        "title": "Quick Links",
+                                                        "__globals__": {
+                                                            "title_color": "",
+                                                            "typography_typography": "globals\/typography?id=8b41252"
+                                                        },
+                                                        "header_size": "h6",
+                                                        "_animation_delay": "100",
+                                                        "title_color": "#FFFFFF"
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "heading",
+                                                    "elType": "widget"
+                                                },
+                                                {
+                                                    "id": "3e3ffb83",
+                                                    "settings": {
+                                                        "icon_list": [
+                                                            {
+                                                                "text": "Privacy Policy",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "_id": "743fb65",
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "Terms of Service",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                },
+                                                                "_id": "2e04810"
+                                                            },
+                                                            {
+                                                                "text": "Credit",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                },
+                                                                "_id": "ea34e2a"
+                                                            },
+                                                            {
+                                                                "text": "FAQ",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                },
+                                                                "_id": "64048f4"
+                                                            }
+                                                        ],
+                                                        "space_between": {
+                                                            "unit": "px",
+                                                            "size": "5",
+                                                            "sizes": []
+                                                        },
+                                                        "icon_color": "#050706",
+                                                        "__globals__": {
+                                                            "icon_color": "",
+                                                            "text_color": "globals\/colors?id=e990a77",
+                                                            "text_color_hover": "globals\/colors?id=b8d5379",
+                                                            "icon_typography_typography": "globals\/typography?id=4636050"
+                                                        },
+                                                        "_animation_delay": "100",
+                                                        "icon_size_tablet": {
+                                                            "unit": "px",
+                                                            "size": "14",
+                                                            "sizes": []
+                                                        },
+                                                        "icon_size_mobile": {
+                                                            "unit": "px",
+                                                            "size": "13",
+                                                            "sizes": []
+                                                        },
+                                                        "icon_size": {
+                                                            "unit": "px",
+                                                            "size": "15",
+                                                            "sizes": []
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "icon-list",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": "1",
+                                            "elType": "container"
+                                        },
+                                        {
+                                            "id": "255fffbd",
+                                            "settings": {
+                                                "_column_size": "25",
+                                                "width": {
+                                                    "size": "25",
+                                                    "unit": "%"
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "width_tablet": {
+                                                    "size": "50",
+                                                    "unit": "%"
+                                                },
+                                                "margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "40",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "content_width": "full"
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "d30955d",
+                                                    "settings": {
+                                                        "title": "Office Location",
+                                                        "__globals__": {
+                                                            "title_color": "",
+                                                            "typography_typography": "globals\/typography?id=8b41252"
+                                                        },
+                                                        "header_size": "h6",
+                                                        "_animation_delay": "100",
+                                                        "title_color": "#FFFFFF"
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "heading",
+                                                    "elType": "widget"
+                                                },
+                                                {
+                                                    "id": "7305f672",
+                                                    "settings": {
+                                                        "icon_list": [
+                                                            {
+                                                                "text": "Jl. Raya Seminyak, Badung.",
+                                                                "selected_icon": {
+                                                                    "value": "fas fa-map-marker-alt",
+                                                                    "library": "fa-solid"
+                                                                },
+                                                                "_id": "743fb65",
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "(+62) 12 345 678 90",
+                                                                "selected_icon": {
+                                                                    "value": "fas fa-phone-alt",
+                                                                    "library": "fa-solid"
+                                                                },
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                },
+                                                                "_id": "2e04810"
+                                                            },
+                                                            {
+                                                                "text": "Mon - Sat : 10:00 AM - 20:00 PM Sunday : Closed",
+                                                                "selected_icon": {
+                                                                    "value": "fas fa-clock",
+                                                                    "library": "fa-solid"
+                                                                },
+                                                                "link": {
+                                                                    "url": "#",
+                                                                    "is_external": "",
+                                                                    "nofollow": "",
+                                                                    "custom_attributes": ""
+                                                                },
+                                                                "_id": "ea34e2a"
+                                                            }
+                                                        ],
+                                                        "space_between": {
+                                                            "unit": "px",
+                                                            "size": "10",
+                                                            "sizes": []
+                                                        },
+                                                        "__globals__": {
+                                                            "icon_color": "globals\/colors?id=b8d5379",
+                                                            "text_color": "globals\/colors?id=e990a77",
+                                                            "text_color_hover": "globals\/colors?id=b8d5379",
+                                                            "icon_typography_typography": "globals\/typography?id=4636050"
+                                                        },
+                                                        "_animation_delay": "100",
+                                                        "icon_size_tablet": {
+                                                            "unit": "px",
+                                                            "size": "14",
+                                                            "sizes": []
+                                                        },
+                                                        "icon_size_mobile": {
+                                                            "unit": "px",
+                                                            "size": "13",
+                                                            "sizes": []
+                                                        },
+                                                        "icon_size": {
+                                                            "unit": "px",
+                                                            "size": "15",
+                                                            "sizes": []
+                                                        },
+                                                        "text_indent": {
+                                                            "unit": "px",
+                                                            "size": "5",
+                                                            "sizes": []
+                                                        },
+                                                        "icon_self_vertical_align": "flex-start",
+                                                        "icon_vertical_offset": {
+                                                            "unit": "px",
+                                                            "size": "5",
+                                                            "sizes": []
+                                                        },
+                                                        "_padding_tablet": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "40",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": ""
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "icon-list",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": "1",
+                                            "elType": "container"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "7c70c718",
+                                    "settings": {
+                                        "text": "Divider",
+                                        "color": "#78787830",
+                                        "gap": {
+                                            "unit": "px",
+                                            "size": "2",
+                                            "sizes": []
+                                        },
+                                        "_element_width_tablet": "inherit"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "divider",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "42eb52a4",
+                                    "settings": {
+                                        "structure": "20",
+                                        "margin": {
+                                            "unit": "px",
+                                            "top": "",
+                                            "right": "0",
+                                            "bottom": "",
+                                            "left": "0",
+                                            "isLinked": "1"
+                                        },
+                                        "flex_gap": {
+                                            "size": "0",
+                                            "column": "0",
+                                            "row": "0",
+                                            "unit": "px"
+                                        },
+                                        "reverse_order_mobile": "reverse-mobile",
+                                        "flex_direction": "row",
+                                        "flex_align_items": "stretch",
+                                        "content_width": "full",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": "1"
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "562def30",
+                                            "settings": {
+                                                "_column_size": "50",
+                                                "flex_justify_content": "center",
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "00",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "content_width": "full",
+                                                "padding_tablet": {
+                                                    "unit": "px",
+                                                    "top": "40",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "padding_mobile": {
+                                                    "unit": "px",
+                                                    "top": "40",
+                                                    "right": "0",
+                                                    "bottom": "80",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "558efe9e",
+                                                    "settings": {
+                                                        "title": "Copyright \u00a9 2024 Real Estate Template Kit by Jegtheme",
+                                                        "header_size": "div",
+                                                        "align": "center",
+                                                        "__globals__": {
+                                                            "title_color": "globals\/colors?id=e990a77",
+                                                            "typography_typography": "globals\/typography?id=06af348"
+                                                        },
+                                                        "_animation_delay": "1500",
+                                                        "align_mobile": "center",
+                                                        "_margin_mobile": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": ""
+                                                        },
+                                                        "_padding_mobile": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "40",
+                                                            "bottom": "0",
+                                                            "left": "40",
+                                                            "isLinked": ""
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "heading",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": "1",
+                                            "elType": "container"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "container"
+                                }
+                            ],
+                            "isInner": "1",
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": "1",
+                    "elType": "container"
+                }
+            ],
+            "isInner": "",
+            "elType": "container"
+        }
+    ],
+    "page_settings": {
+        "eael_ext_toc_title": "Table of Contents",
+        "template": "elementor_canvas"
+    }
+}
